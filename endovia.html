@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1">
+    <title>Endovia | نرم‌افزار تخصصی اندوسکوپی</title>
+    <meta name="description" content="Endovia — نرم‌افزار حرفه‌ای مدیریت و تصویربرداری اندوسکوپی برای مراکز درمانی و بیمارستان‌ها">
+    <link rel="shortcut icon" href="logo/app.ico" type="image/x-icon">
+    <link href="styles/fonts.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+<header>
+  <div class="wrap nav-inner">
+    <div class="brand">
+      <div class="logo-slot" aria-hidden="true">
+          <img src="logo/logo.png" alt="">
+      </div>
+      <div class="brand-name">Endo<span>via</span></div>
+    </div>
+
+    <nav class="main-nav" aria-label="منوی اصلی">
+      <ul>
+        <li><a href="#home" class="nav-link">خانه</a></li>
+        <li><a href="#features" class="nav-link">امکانات</a></li>
+        <li><a href="#plans" class="nav-link">پلن‌ها</a></li>
+        <li><a href="#purchase" class="nav-link">خرید</a></li>
+        <li><a href="#support" class="nav-link">پشتیبانی</a></li>
+      </ul>
+    </nav>
+
+    <div class="header-actions">
+      <a href="#purchase" class="btn btn-ghost btn-sm nav-link">استعلام قیمت</a>
+      <button class="nav-toggle" id="navToggle" aria-label="باز کردن منو" aria-expanded="false">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+    </div>
+  </div>
+
+  <div class="mobile-drawer" id="mobileDrawer">
+    <a href="#home" class="nav-link">خانه</a>
+    <a href="#features" class="nav-link">امکانات</a>
+    <a href="#plans" class="nav-link">پلن‌ها</a>
+    <a href="#purchase" class="nav-link">خرید و استعلام قیمت</a>
+    <a href="#support" class="nav-link">پشتیبانی فنی</a>
+    <a href="#purchase" class="btn btn-primary btn-block nav-link">استعلام قیمت</a>
+  </div>
+</header>
+<section class="hero" id="home">
+  <div class="hero-canvas-wrap">
+    <canvas id="hero-canvas"></canvas>
+  </div>
+
+  <div class="hero-hud" aria-hidden="true">
+    <svg viewBox="0 0 100 100" preserveAspectRatio="none">
+      <path class="corner" d="M2,14 V2 H14" fill="none" stroke-width="0.5"/>
+      <path class="corner" d="M86,2 H98 V14" fill="none" stroke-width="0.5"/>
+      <path class="corner" d="M98,86 V98 H86" fill="none" stroke-width="0.5"/>
+      <path class="corner" d="M14,98 H2 V86" fill="none" stroke-width="0.5"/>
+    </svg>
+  </div>
+
+  <div class="hero-inner">
+    <div class="eyebrow">نرم‌افزار تخصصی اندوسکوپی</div>
+    <h1>دیدن دقیق‌تر، <em>تشخیص</em> مطمئن‌تر</h1>
+    <p class="lead">
+      Endovia بستری یکپارچه برای ثبت، مشاهده و آرشیو تصاویر اندوسکوپی است؛
+      طراحی‌شده برای مطب‌ها، کلینیک‌ها و بیمارستان‌هایی که به دقت تصویر و سرعت گزارش‌گیری اهمیت می‌دهند.
+    </p>
+    <div class="hero-ctas">
+      <a href="#plans" class="btn btn-primary nav-link">مشاهده پلن‌ها</a>
+      <a href="#purchase" class="btn btn-ghost nav-link">درخواست دمو و استعلام قیمت</a>
+    </div>
+
+    <div class="hero-specs">
+      <div class="spec"><b>0ms~</b><span>تاخیر نمایش تصویر زنده</span></div>
+      <div class="spec"><b>DICOM</b><span>سازگار با استاندارد تصویربرداری پزشکی</span></div>
+      <div class="spec"><b>+200</b><span>مرکز درمانی کاربر</span></div>
+    </div>
+  </div>
+
+  <div class="scroll-cue" aria-hidden="true">
+    <span>SCROLL</span>
+    <div class="line"></div>
+  </div>
+</section>
+
+<div class="aperture-divider" aria-hidden="true">
+  <div class="rule"></div>
+  <svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke-width="1"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1" stroke-width="1"/></svg>
+  <div class="rule"></div>
+</div>
+<section id="features">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="eyebrow">امکانات پلتفرم</div>
+      <h2>هر آنچه یک تیم درمانی برای اندوسکوپی دیجیتال نیاز دارد</h2>
+      <p>از تصویربرداری زنده تا آرشیو ایمن پرونده بیماران، اندوویا در یک محیط کاربری ساده و یکپارچه ارائه می‌شود.</p>
+    </div>
+
+    <div class="feature-grid">
+      <div class="feature-card reveal">
+        <div class="feature-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="13" height="11" rx="2"/><path d="M16 10.5l5-3v9l-5-3"/></svg>
+        </div>
+        <h3>تصویربرداری زنده با کیفیت بالا</h3>
+        <p>نمایش هم‌زمان تصویر دوربین اندوسکوپی روی مانیتور با کمترین تاخیر ممکن، برای تصمیم‌گیری دقیق‌تر در حین معاینه.</p>
+      </div>
+
+      <div class="feature-card reveal">
+        <div class="feature-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="6" rx="8" ry="3"/><path d="M4 6v6c0 1.66 3.58 3 8 3s8-1.34 8-3V6"/><path d="M4 12v6c0 1.66 3.58 3 8 3s8-1.34 8-3v-6"/></svg>
+        </div>
+        <h3>سازگاری با استاندارد DICOM</h3>
+        <p>تبادل آسان تصاویر و گزارش‌ها با سایر سیستم‌های تصویربرداری پزشکی و بایگانی بیمارستانی.</p>
+      </div>
+
+      <div class="feature-card reveal">
+        <div class="feature-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6l7-3z"/><path d="M9.5 12l1.8 1.8L14.5 10"/></svg>
+        </div>
+        <h3>ذخیره‌سازی امن اطلاعات</h3>
+        <p>رمزنگاری اطلاعات و تصاویر بیماران مطابق با اصول حریم خصوصی داده‌های پزشکی.</p>
+      </div>
+
+      <div class="feature-card reveal">
+        <div class="feature-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3v4M7 3h10v4H7z"/><path d="M6 11h12M6 15h8M6 19h10"/></svg>
+        </div>
+        <h3>گزارش‌ساز هوشمند</h3>
+        <p>تهیه خودکار گزارش تشخیصی از روی تصاویر ثبت‌شده و یادداشت‌های پزشک، آماده چاپ یا ارسال.</p>
+      </div>
+
+      <div class="feature-card reveal">
+        <div class="feature-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/></svg>
+        </div>
+        <h3>سازگاری با تجهیزات مختلف</h3>
+        <p>اتصال به انواع دوربین و منبع نور اندوسکوپی موجود در بازار بدون نیاز به سخت‌افزار اختصاصی.</p>
+      </div>
+
+      <div class="feature-card reveal">
+        <div class="feature-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20a8 8 0 0116 0"/><path d="M12 20V11"/><path d="M12 11l4-4"/><circle cx="12" cy="20" r="1"/></svg>
+        </div>
+        <h3>داشبورد مدیریتی</h3>
+        <p>پیگیری وضعیت بیماران، نوبت‌دهی و آمار مرکز درمانی، همه در یک نمای واحد و قابل شخصی‌سازی.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="aperture-divider" aria-hidden="true">
+  <div class="rule"></div>
+  <svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke-width="1"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1" stroke-width="1"/></svg>
+  <div class="rule"></div>
+</div>
+<section id="plans">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="eyebrow">پلن‌های نرم‌افزار</div>
+      <h2>پلنی متناسب با مقیاس مرکز درمانی شما</h2>
+      <p>هر پلن با زاویه دید و سطح امکانات متفاوتی طراحی شده تا از یک مطب کوچک تا یک مرکز درمانی بزرگ را پوشش دهد. برای قیمت هر پلن با ما در تماس باشید.</p>
+    </div>
+
+    <div class="plans-grid">
+      <div class="plan-card reveal">
+        <span class="plan-badge">زاویه دید ۹۰°</span>
+        <h3>نرمال</h3>
+        <p class="plan-audience">مناسب مطب‌ها و کلینیک‌های تخصصی کوچک</p>
+        <ul class="plan-features">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>ماژول پایه ثبت و مشاهده تصاویر اندوسکوپی</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>ذخیره‌سازی محلی گزارش‌های بیماران</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>رابط کاربری ساده برای پزشک و دستیار</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>پشتیبانی از دوربین‌های استاندارد اندوسکوپی</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>گزارش‌گیری پایه از ویزیت‌ها</li>
+        </ul>
+        <a href="#purchase" class="btn btn-ghost btn-block nav-link">استعلام قیمت</a>
+      </div>
+      <div class="plan-card is-featured reveal">
+        <span class="plan-ribbon">پرکاربردترین</span>
+        <span class="plan-badge">زاویه دید ۱۲۰°</span>
+        <h3>پرو</h3>
+        <p class="plan-audience">مناسب بیمارستان‌ها و مراکز تصویربرداری متوسط</p>
+        <ul class="plan-features">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>همه امکانات پلن نرمال</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>پشتیبانی از استاندارد DICOM</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>ابزار اندازه‌گیری و علامت‌گذاری روی تصویر و ویدیو</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>آرشیو هوشمند بر اساس بیمار، پزشک و تاریخ</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>خروجی گزارش PDF قابل ارسال</li>
+        </ul>
+        <a href="#purchase" class="btn btn-primary btn-block nav-link">استعلام قیمت</a>
+      </div>
+      <div class="plan-card reveal">
+        <span class="plan-badge">زاویه دید ۱۷۰° + AI</span>
+        <h3>پرومکس</h3>
+        <p class="plan-audience">مناسب مراکز درمانی بزرگ و دانشگاهی</p>
+        <ul class="plan-features">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>به زودی ...</li>
+        </ul>
+        <a href="#purchase" class="btn btn-ghost btn-block nav-link">استعلام قیمت</a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<div class="aperture-divider" aria-hidden="true">
+  <div class="rule"></div>
+  <svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke-width="1"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1" stroke-width="1"/></svg>
+  <div class="rule"></div>
+</div>
+<section id="purchase">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="eyebrow">خرید و استعلام قیمت</div>
+      <h2>برای دریافت قیمت با ما در تماس باشید</h2>
+    </div>
+
+    <div class="contact-info">
+      <div class="feature-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6l7-3z"/><path d="M9 12.5l2 2 4-4.5"/></svg>
+      </div>
+      <h3>خرید نرم‌افزار اندوویا</h3>
+      <p>
+        شماره تماس و توضیحات مربوط به مرکز درمانی خود، تعداد کاربران و پلن مدنظرتان (نرمال، پرو یا پرومکس) را وارد کنید.
+        کارشناسان فروش اندوویا در کمتر از ۲۴ ساعت کاری با شما تماس می‌گیرند و قیمت نهایی متناسب با نیاز شما اعلام می‌شود.
+      </p>
+      <div class="direct-line">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.12.9.34 1.79.66 2.65a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.43-1.23a2 2 0 012.11-.45c.86.32 1.75.54 2.65.66A2 2 0 0122 16.92z"/></svg>
+        <div>
+          <b>0922 073 5928</b>
+          <span>واحد فروش | شنبه تا چهارشنبه، ۹ تا ۱۷</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<div class="aperture-divider" aria-hidden="true">
+  <div class="rule"></div>
+  <svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke-width="1"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1" stroke-width="1"/></svg>
+  <div class="rule"></div>
+</div>
+<section id="support">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="eyebrow">پشتیبانی فنی</div>
+      <h2>در کنار شما در تمام مراحل استفاده</h2>
+    </div>
+      <div class="contact-info">
+        <div class="feature-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18v-6a9 9 0 0118 0v6"/><path d="M21 19a2 2 0 01-2 2h-1a2 2 0 01-2-2v-3a2 2 0 012-2h3zM3 19a2 2 0 002 2h1a2 2 0 002-2v-3a2 2 0 00-2-2H3z"/></svg>
+        </div>
+        <h3>پشتیبانی فنی اندوویا</h3>
+        <p>
+          تیم پشتیبانی فنی اندوویا آماده پاسخگویی به مشکلات نصب، راه‌اندازی، به‌روزرسانی و استفاده روزمره از نرم‌افزار است.
+          شماره تماس و شرح مشکل خود را وارد کنید تا در سریع‌ترین زمان ممکن با شما تماس گرفته شود.
+        </p>
+        <div class="direct-line">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.12.9.34 1.79.66 2.65a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.43-1.23a2 2 0 012.11-.45c.86.32 1.75.54 2.65.66A2 2 0 0122 16.92z"/></svg>
+          <div>
+            <b>0991 175 1142</b>
+            <span>پشتیبانی فنی | ۷ روز هفته، ۸ تا ۲۲</span>
+          </div>
+        </div>
+    </div>
+  </div>
+</section>
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="brand">
+          <div class="logo-slot" aria-hidden="true">
+            <img src="logo/logo.png" alt="">
+          </div>
+          <div class="brand-name">Endo<span>via</span></div>
+        </div>
+        <p>نرم‌افزار تخصصی مدیریت و تصویربرداری اندوسکوپی؛ همراه مطمئن مراکز درمانی برای دیدنی دقیق‌تر و تشخیصی مطمئن‌تر.</p>
+        <div class="social-row">
+          <a href="#" aria-label="اینستاگرام"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1"/></svg></a>
+          <a href="#" aria-label="تلگرام"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 4L3 11l6 2m12-9l-4 17-8-6m12-11L9 13"/></svg></a>
+          <a href="#" aria-label="لینکدین"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M7 10v7M7 7v.01M11 17v-4.5a2 2 0 014 0V17M11 12.5V17"/></svg></a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>لینک‌های سریع</h4>
+        <ul>
+          <li><a href="#home" class="nav-link">خانه</a></li>
+          <li><a href="#features" class="nav-link">امکانات</a></li>
+          <li><a href="#plans" class="nav-link">پلن‌ها</a></li>
+          <li><a href="#purchase" class="nav-link">خرید</a></li>
+          <li><a href="#support" class="nav-link">پشتیبانی فنی</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>پلن‌ها</h4>
+        <ul>
+          <li><a href="#plans" class="nav-link">نرمال</a></li>
+          <li><a href="#plans" class="nav-link">پرو</a></li>
+          <li><a href="#plans" class="nav-link">پرومکس</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>اطلاعات تماس</h4>
+        <ul>
+          <li class="contact-line">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.12.9.34 1.79.66 2.65a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.43-1.23a2 2 0 012.11-.45c.86.32 1.75.54 2.65.66A2 2 0 0122 16.92z"/></svg>
+            <b>0992 073 5928</b>
+          </li>
+          <li class="contact-line">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 21s-7-6.2-7-11a7 7 0 0114 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.4"/></svg>
+            <span style="font-family:var(--font-fa)">تبریز ، 17 شهریور جدید ، به سمت چهارراه  باغ شمال ، 50 متر مانده به چهارراه باغ شمال ساختمان 10 طبقه 4</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© ۱۴۰۵ Endovia — کلیه حقوق محفوظ است.</span>
+      <div class="legal-links">
+        <a href="#">حریم خصوصی</a>
+        <a href="#">قوانین استفاده</a>
+      </div>
+    </div>
+  </div>
+</footer>
+<script src="js/three.min.js"></script>
+<script src="js/scripts.js"></script>
+</body>
+</html>
